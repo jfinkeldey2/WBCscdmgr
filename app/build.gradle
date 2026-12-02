@@ -1,7 +1,7 @@
 apply plugin: 'com.android.application'
 
 android {
-	compileSdk 35
+	compileSdk=36
 	/* Sync indicted to remove buildToolsVersion and update compileSdkVersion
 	compileSdkVersion 27
 	buildToolsVersion "27.0.3"
@@ -13,7 +13,7 @@ android {
 		/* updated below for 2023 publishing
 		targetSdkVersion 27
 		*/
-		targetSdkVersion 35
+		targetSdkVersion 36
 		versionCode 20260017
 		versionName "2026.017"
 	}
